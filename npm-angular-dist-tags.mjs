@@ -21,7 +21,7 @@ const resolved = npa.resolve(manifest.name, manifest.version);
 const registry = npmFetch.pickRegistry(resolved, opts);
 const packumentUrl =
   `${registry.replace(/\/$/, '')}/${encodeURIComponent(manifest.name)}`;
-const packument = await npmFetch.json(packumentUrl);
+const packument = await npmFetch.json(packumentUrl, opts);
 const versions = semver.rsort(Object.keys(packument.versions)
   .map(v => semver.parse(v)));
 
