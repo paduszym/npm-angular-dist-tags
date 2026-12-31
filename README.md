@@ -3,8 +3,7 @@
 ![NPM Version](https://img.shields.io/npm/v/npm-angular-dist-tags)
 ![NPM License](https://img.shields.io/npm/l/npm-angular-dist-tags)
 
-Simple utility for automatically organizing any npm package dist-tags like
-Angular does.
+Simple utility for automatically organizing any npm package dist-tags like Angular does.
 
 ## Usage
 
@@ -12,8 +11,7 @@ Angular does.
 npx npm-angular-dist-tags <pkg-spec>
 ```
 
-where `<pkg-spec>` is local directory with `package.json` or just npm
-package name.
+where `<pkg-spec>` is local directory with `package.json` or just npm package name.
 
 ## Example
 
@@ -52,7 +50,6 @@ $ npx npm-angular-dist-tags .
 # list tags
 ##
 $ npm dist-tag ls foobar
-beta: 3.0.0-rc.0
 next: 3.0.0-next.0
 latest: 3.0.0
 v1-lts: 1.0.0
